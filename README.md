@@ -1,6 +1,8 @@
 # Natthawat (DerbSwag)
 
-IT/System Infrastructure Engineer in Chonburi, Thailand, preparing for Cloud/DevOps roles. I support infrastructure and more than 100 users in a manufacturing environment, with hands-on work in networking, monitoring, automation, and incident response.
+**Seeking Junior Cloud / DevOps Engineer opportunities.**
+
+IT/System Infrastructure Engineer in Chonburi, Thailand. I support infrastructure and more than 100 users in a manufacturing environment, with hands-on work in networking, monitoring, automation, and incident response.
 
 **Operational impact:** endpoint onboarding reduced from about 45 to 5 minutes per device; a Python ETL workflow reduced a recurring 3-hour weekly task to under 10 minutes. [Impact and evidence](#operational-impact) below explains the work and the scope of these internal estimates.
 
@@ -10,9 +12,9 @@ IT/System Infrastructure Engineer in Chonburi, Thailand, preparing for Cloud/Dev
 
 | Project | What it demonstrates | Evidence |
 | --- | --- | --- |
-| [Proxmox k3s Infrastructure Lab](https://github.com/DerbSwag/proxmox-k8s-infra) | Virtualization, Kubernetes, GitOps, monitoring, backup, and recovery practice in a public-safe lab. | [Architecture](https://github.com/DerbSwag/proxmox-k8s-infra/blob/master/docs/architecture.md) · [Disaster recovery](https://github.com/DerbSwag/proxmox-k8s-infra/blob/master/docs/disaster-recovery.md) · [Runbooks](https://github.com/DerbSwag/proxmox-k8s-infra/tree/master/docs/runbooks) |
+| [Proxmox k3s Infrastructure Lab](https://github.com/DerbSwag/proxmox-k8s-infra) | Virtualization, Kubernetes, GitOps, monitoring, backup, and recovery practice in a public-safe lab. | [Architecture](https://github.com/DerbSwag/proxmox-k8s-infra/blob/main/docs/architecture.md) · [Disaster recovery](https://github.com/DerbSwag/proxmox-k8s-infra/blob/main/docs/disaster-recovery.md) · [Runbooks](https://github.com/DerbSwag/proxmox-k8s-infra/tree/main/docs/runbooks) |
 | [DevOps FastAPI Lab](https://github.com/DerbSwag/Devops-fastapi-lab) | Containerized FastAPI, Kubernetes/Helm, CI, and observability practice. | [CI workflow](https://github.com/DerbSwag/Devops-fastapi-lab/blob/main/.github/workflows/ci.yml) · [Tests](https://github.com/DerbSwag/Devops-fastapi-lab/tree/main/tests) · [Project README](https://github.com/DerbSwag/Devops-fastapi-lab/blob/main/README.md) |
-| [Fullstack Docker Compose](https://github.com/DerbSwag/fullstack-docker-compose) | React, Express and MySQL in Docker Compose with health checks. Real MySQL CRUD integration and Playwright browser E2E tests cover persistence, validation and database failure/recovery. CI #44 passed all three jobs (validate, integration, E2E). Local lab; no active server deployment. | [Passing CI #44](https://github.com/DerbSwag/fullstack-docker-compose/actions/runs/50990945790) · [CI workflow](https://github.com/DerbSwag/fullstack-docker-compose/blob/main/.github/workflows/ci.yml) · [Validation guide](https://github.com/DerbSwag/fullstack-docker-compose/blob/main/docs/PR_CI_VALIDATION.md) · [Project README](https://github.com/DerbSwag/fullstack-docker-compose/blob/main/README.md) |
+| [Fullstack Docker Compose](https://github.com/DerbSwag/fullstack-docker-compose) | Real MySQL CRUD and Playwright browser E2E, including persistence and database outage/recovery, through Docker Compose. Local lab. | [Passing CI #44](https://github.com/DerbSwag/fullstack-docker-compose/actions/runs/50990945790) · [Validation guide](https://github.com/DerbSwag/fullstack-docker-compose/blob/main/docs/PR_CI_VALIDATION.md) · [Project README](https://github.com/DerbSwag/fullstack-docker-compose/blob/main/README.md) |
 
 The three selected projects are public-safe learning labs. Production experience and related demos are described below.
 
@@ -63,17 +65,17 @@ Historical lab: [Google Cloud DevOps Assistant](https://github.com/DerbSwag/devo
 
 ---
 
-## Education & Certifications
+## Education
 
 Diploma - Digital Business Technology  
 Bangkok Technical Business Administration Vocational College | GPA: 3.36
 
-Certifications:
+## Courses & Certificates
 
+- GitHub for Developers - BorntoDev
+- Python Programming - FutureSkill
 - Google AI Essentials - Google
 - Google Prompting Essentials - Google
-- Python Programming - FutureSkill
-- GitHub for Developers - BorntoDev
 - Google UX Design - Google
 
 ---
@@ -83,7 +85,3 @@ Certifications:
 - Email: natthawat.derb@gmail.com
 - Location: Chonburi, Thailand
 - GitHub: [github.com/DerbSwag](https://github.com/DerbSwag)
-
-Open to: System / Infrastructure Engineer roles, network/system implementation, junior Cloud/DevOps opportunities, and automation-focused IT operations.
-
-Building infrastructure, automation, and realistic hands-on labs one practical step at a time.

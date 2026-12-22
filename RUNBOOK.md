@@ -26,6 +26,10 @@
 
 Keep the opening section short: role, documented operational impact, and three selected Cloud/DevOps projects with direct evidence links. Separate public-safe labs from production experience and mark retired cloud labs as historical.
 
+State the target Junior Cloud / DevOps role directly below the name. Keep the Fullstack description concise and link its passing CI, validation guide and project README. Present learning credentials under Courses & Certificates, with GitHub and Python courses first. Preserve existing credential names and add verification links only when the actual credential URLs are available.
+
+The Proxmox repository now uses `main`; architecture, disaster-recovery and runbook evidence links target that branch. Check upstream branch changes when reviewing profile links.
+
 Keep production responsibilities and technical skills concise; consolidate repeated lab descriptions under one section. For reported operational outcomes, document the measurement scope and link public-safe implementation evidence where available. Clearly identify related demos that do not reproduce the original workflow, and describe any limits on independent verification without publishing company data or timing records.
 
 ### 2. Update GitHub Stats / Badges
