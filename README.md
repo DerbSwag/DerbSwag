@@ -1,165 +1,22 @@
-# Hi, I'm Natthawat (DerbSwag)
+# Natthawat (DerbSwag)
 
-IT/System Infrastructure Engineer based in Chonburi, Thailand.
+IT/System Infrastructure Engineer in Chonburi, Thailand, preparing for Cloud/DevOps roles. I support infrastructure and more than 100 users in a manufacturing environment, with hands-on work in networking, monitoring, automation, and incident response.
 
-I work as the primary hands-on IT engineer in a manufacturing environment supporting 100+ users, covering networking, FortiGate firewall, Windows/Linux servers, monitoring, automation, backup operations, and day-to-day IT support.
+**Operational impact:** endpoint onboarding reduced from about 45 to 5 minutes per device; a Python ETL workflow reduced a recurring 3-hour weekly task to under 10 minutes. These figures come from internal work; the linked repositories are public-safe demos or learning labs, not production deployments.
 
-I am building toward Cloud/DevOps roles through practical labs with Proxmox VE, k3s Kubernetes, ArgoCD, Terraform, Ansible, Prometheus, Grafana, Loki, Zabbix, and GitHub Actions.
+[Email](mailto:natthawat.derb@gmail.com) · [Infrastructure lab](https://github.com/DerbSwag/proxmox-k8s-infra) · [DevOps application lab](https://github.com/DerbSwag/Devops-fastapi-lab) · [Docker Compose lab](https://github.com/DerbSwag/fullstack-docker-compose)
 
-Chonburi, Thailand | natthawat.derb@gmail.com | [github.com/DerbSwag](https://github.com/DerbSwag)
+## Selected Cloud/DevOps Projects
 
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
+| Project | What it demonstrates | Evidence |
+| --- | --- | --- |
+| [Proxmox k3s Infrastructure Lab](https://github.com/DerbSwag/proxmox-k8s-infra) | Virtualization, Kubernetes, GitOps, monitoring, backup, and recovery practice in a public-safe lab. | [Architecture](https://github.com/DerbSwag/proxmox-k8s-infra/blob/master/docs/architecture.md) · [Disaster recovery](https://github.com/DerbSwag/proxmox-k8s-infra/blob/master/docs/disaster-recovery.md) · [Runbooks](https://github.com/DerbSwag/proxmox-k8s-infra/tree/master/docs/runbooks) |
+| [DevOps FastAPI Lab](https://github.com/DerbSwag/Devops-fastapi-lab) | Containerized FastAPI, Kubernetes/Helm, CI, and observability practice. | [CI workflow](https://github.com/DerbSwag/Devops-fastapi-lab/blob/main/.github/workflows/ci.yml) · [Tests](https://github.com/DerbSwag/Devops-fastapi-lab/tree/main/tests) · [Project README](https://github.com/DerbSwag/Devops-fastapi-lab/blob/main/README.md) |
+| [Fullstack Docker Compose](https://github.com/DerbSwag/fullstack-docker-compose) | React, Express, MySQL, Compose health checks, and integration-test practice. Local lab; no active server deployment. | [CI workflow](https://github.com/DerbSwag/fullstack-docker-compose/blob/main/.github/workflows/ci.yml) · [Validation guide](https://github.com/DerbSwag/fullstack-docker-compose/blob/main/docs/PR_CI_VALIDATION.md) · [Project README](https://github.com/DerbSwag/fullstack-docker-compose/blob/main/README.md) |
 
----
-
-## Career Focus
-
-Infrastructure Engineer -> Cloud/DevOps -> Platform / DevSecOps
-
-Strongest areas:
-
-- Infrastructure operations for manufacturing IT environments
-- FortiGate firewall, VLAN segmentation, VPN, NAT, and network troubleshooting
-- Windows/Linux server support, endpoint operations, and monitoring
-- Zabbix, Prometheus, Grafana, Loki, and alerting workflows
-- Python, PowerShell, Bash, SQL, and GLPI API automation
-- Proxmox, Kubernetes, GitOps, Terraform, and Ansible labs
+For Windows and IT automation roles, see the [IT Automation Toolkit](https://github.com/DerbSwag/IT-Automation-Toolkit). Other labs include [AWS Terraform](https://github.com/DerbSwag/aws-terraform-lab) and [Ansible playbooks](https://github.com/DerbSwag/ansible-playbooks). My [Google Cloud assistant](https://github.com/DerbSwag/devops-assistant-agent) is a historical learning lab and is not running now.
 
 ---
-
-## Current Focus
-
-- Hybrid Infrastructure Lab: Proxmox VE, k3s, ArgoCD, monitoring, and infrastructure documentation
-- Windows IT Automation: endpoint onboarding, inventory collection, GLPI asset workflows, and Zabbix Agent deployment
-- AWS Terraform Lab: practicing Terraform with VPC, EC2, security groups, user data, CI validation, remote-state bootstrap code/docs, and planned ALB/RDS expansion
-- AI-assisted Lab Work: using AI tools for documentation, troubleshooting notes, README cleanup, and RAG/LLMOps learning experiments
-
----
-
-## Featured Projects
-
-### Production-Inspired / Public-Safe Demos
-
-These repositories are public-safe versions of workflows inspired by real operational work. Sensitive company-specific data, endpoints, credentials, hostnames, and internal topology details are removed or replaced with dummy data.
-
-#### [Windows IT Automation Toolkit](https://github.com/DerbSwag/IT-Automation-Toolkit)
-
-Public-safe demo version of an internal Windows IT automation toolkit used for endpoint onboarding, inventory collection, GLPI asset workflows, and Zabbix Agent deployment.
-
-- One-click inventory collection and silent GLPI Agent deployment workflow
-- GLPI API scripts for asset registration and device status update practice
-- Zabbix Agent deployment helper for monitored endpoints
-- Internal impact: reduced endpoint onboarding from about 45 minutes to about 5 minutes per device
-
-`PowerShell` `Batch` `PHP` `GLPI API` `Zabbix` `Windows`
-
-#### [Factory Attendance Dashboard](https://github.com/DerbSwag/factory_demo)
-
-Public-safe demo version of an internal attendance and OT workflow concept, rebuilt with dummy data for portfolio sharing.
-
-- Attendance status logic and OT calculation workflow
-- Filtering by department, date, and keyword
-- Excel export and pytest-based test suite
-- Company-specific data, employee records, and internal logic sanitized
-
-`Python` `Tkinter` `Pandas` `openpyxl` `pytest`
-
----
-
-### Infrastructure / DevOps Learning Labs
-
-These projects are hands-on learning labs built to practice infrastructure, automation, DevOps, observability, and GitOps. They are not production systems, but they follow realistic operational patterns where possible.
-
-#### [Proxmox k3s Infrastructure Lab](https://github.com/DerbSwag/proxmox-k8s-infra)
-
-Public-safe infrastructure lab based on real hands-on infrastructure practice, covering virtualization, Kubernetes, GitOps, monitoring, automation, backup workflows, and runbook documentation.
-
-- Proxmox VE cluster lab running a multi-node k3s Kubernetes environment
-- ArgoCD GitOps workflow with auto-sync, repository authentication recovery, app change, and self-heal practice
-- Zabbix v7 monitoring practice for servers, Kubernetes nodes, Windows hosts, and SNMP devices
-- Prometheus, Grafana, Loki, Alertmanager, dashboard, and alerting labs
-- PostgreSQL backup, remote backup copy, checksum verification, restore drill, and cleanup/runbook practice
-- Linux incident recovery notes covering systemd degraded state, logrotate troubleshooting, and shell PATH recovery
-- Terraform and Ansible infrastructure automation practice
-
-`Proxmox VE` `k3s` `ArgoCD` `Terraform` `Ansible` `Zabbix` `Prometheus` `Grafana` `Loki`
-
-#### [DevOps FastAPI Lab](https://github.com/DerbSwag/Devops-fastapi-lab)
-
-Hands-on DevOps learning lab using FastAPI to practice Docker, Kubernetes, GitOps, CI/CD, and observability.
-
-- Kubernetes practice: Deployment, StatefulSet, DaemonSet, RBAC, Ingress/TLS, HPA, GitOps, and Loki logging
-- CI/CD practice with GitHub Actions, GHCR, Docker, Helm, and ArgoCD
-- Observability practice with Prometheus, Grafana, Loki, and Alertmanager
-
-`FastAPI` `Docker` `Kubernetes` `Helm` `GitHub Actions` `GHCR` `ArgoCD` `Prometheus` `Grafana` `Loki`
-
-#### [AWS Terraform Lab](https://github.com/DerbSwag/aws-terraform-lab)
-
-Hands-on AWS Infrastructure-as-Code lab using Terraform to practice provisioning cloud infrastructure for a Docker/FastAPI deployment.
-
-- VPC, EC2, security groups, and basic network layout
-- Docker and Nginx bootstrap through EC2 user data
-- CI checks for Terraform formatting and validation
-- Remote-state bootstrap code/docs with S3 backend and DynamoDB locking pattern
-- Planned practice areas: ALB, private subnets, RDS, and Route 53
-
-`Terraform` `AWS` `EC2` `VPC` `S3` `DynamoDB` `Docker` `Nginx` `FastAPI`
-
-#### [Ansible Playbooks Lab](https://github.com/DerbSwag/ansible-playbooks)
-
-Hands-on Ansible lab for practicing Linux provisioning, Docker deployment, monitoring setup, and basic hardening.
-
-- Docker setup and FastAPI deployment automation
-- Monitoring stack templates for Prometheus/Grafana workflows
-- Linux configuration and security hardening practice
-
-`Ansible` `Jinja2` `Docker` `Ubuntu` `Prometheus` `Grafana`
-
----
-
-### AI-Assisted Learning / Documentation Labs
-
-#### [LLMOps Platform Lab](https://github.com/DerbSwag/llmops-platform-lab)
-
-Hands-on learning lab for exploring LLM gateway, RAG pipeline, security guardrails, and observability concepts with AI-assisted development support.
-
-- FastAPI-based LLM gateway pattern
-- RAG pipeline and prompt/security guard concept practice
-- Prometheus and Grafana observability practice for AI service experiments
-- Built with AI-assisted documentation, troubleshooting, and implementation support
-
-`Python` `Docker` `FastAPI` `RAG` `Prometheus` `Grafana`
-
-#### [DevOps Assistant Agent Lab](https://github.com/DerbSwag/devops-assistant-agent)
-
-Hands-on RAG assistant lab using Google Cloud Agent Builder and Gemini to explore DevOps knowledge-base question answering.
-
-- Knowledge-base assistant concept for infrastructure and DevOps notes
-- Gemini-based RAG workflow experiment
-- AI-assisted learning workflow for support notes, documentation, and troubleshooting practice
-
-`Google Cloud` `Gemini` `RAG` `Python` `Terraform` `Ansible`
-
----
-
-### Additional Automation / Web Practice
-
-Beyond the featured repositories, I also maintain smaller automation, documentation, and web practice projects. These include internal IT scripts, SOP/policy documents, frontend demos, and workflow experiments for recurring support tasks.
-
-Public-facing demos are sanitized and use dummy data where needed.
-
-Examples: `content-automation-pipeline`, `MeowN`, `Zone Sleep Hotel`, internal IT guides, endpoint scripts, and policy documentation.
-
----
-
 ## Production Experience
 
 ### IT Support - Scope: IT/System Infrastructure Operations

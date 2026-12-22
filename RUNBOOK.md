@@ -19,7 +19,12 @@
 **When:** Update bio, skills, or project links
 
 1. Edit `README.md`
-2. Commit and push — changes appear on profile immediately
+2. Check that selected project links resolve and that lab claims match current project status
+3. Commit locally; push only after explicit approval. Changes appear on the profile after the push
+
+### Profile content
+
+Keep the opening section short: role, documented operational impact, and three selected Cloud/DevOps projects with direct evidence links. Separate public-safe labs from production experience and mark retired cloud labs as historical.
 
 ### 2. Update GitHub Stats / Badges
 
