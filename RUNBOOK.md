@@ -26,6 +26,8 @@
 
 Keep the opening section short: role, documented operational impact, and three selected Cloud/DevOps projects with direct evidence links. Separate public-safe labs from production experience and mark retired cloud labs as historical.
 
+Keep production responsibilities and technical skills concise; consolidate repeated lab descriptions under one section. For reported operational outcomes, document the measurement scope and link public-safe implementation evidence where available. Clearly identify related demos that do not reproduce the original workflow, and describe any limits on independent verification without publishing company data or timing records.
+
 ### 2. Update GitHub Stats / Badges
 
 - Badges are rendered by shields.io / github-readme-stats
